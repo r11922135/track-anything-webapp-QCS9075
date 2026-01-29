@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment (重要！)
+venv/
+env/
+ENV/
+.venv/
+
+# Models (large files)
+models/*.tflite
+models/*.bin
+models/*.so
+
+# Logs
+*.log
+perf_logs/
+
+# Unused scripts
+unused/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
